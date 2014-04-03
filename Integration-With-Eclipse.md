@@ -11,6 +11,3 @@ or
 ### As jar files
 - add ```yerdy.jar``` and ```gcm.jar``` to your libs folder
 - add ```layout-land\yerdy_theme_dialog.xml``` and ```layout-port\yerdy_theme_dialog.xml``` to your project's res folder
-
-## Unity
-```//TODO: Unity import process```
