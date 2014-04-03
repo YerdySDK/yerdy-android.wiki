@@ -1,8 +1,8 @@
 ###Initialize and Configure Yerdy
--```YRDLog.SetLogLevel(YRDLogLevel)``` (Optional): Yerdy outputs data to LogCat, changing the log level will change the level of messages. ```YRDLogLevel.YRDLogSilent``` or ```YRDLogLevel.YRDLogError``` are recommended for release. 
--```configureMessageDelegate(YerdyMessageDelegate)``` (Recomended): Used to notify your application of pull message actions
--```configureCurrencies(Context, String[])``` (Recomended): Yerdy uses in-game currency changes to track user behaviours. Once set the order cannot be changed without loss or corruption of data, but you can add extras up to 6 total currencies
--```startWithPublisherKey(Context, String)``` (Required): Initializes the yerdy SDK, to get your publisher key please visit [Yerdy](www.yerdy.com)
+- ```YRDLog.SetLogLevel(YRDLogLevel)``` (Optional): Yerdy outputs data to LogCat, changing the log level will change the level of messages. ```YRDLogLevel.YRDLogSilent``` or ```YRDLogLevel.YRDLogError``` are recommended for release. 
+- ```configureMessageDelegate(YerdyMessageDelegate)``` (Recomended): Used to notify your application of pull message actions
+- ```configureCurrencies(Context, String[])``` (Recomended): Yerdy uses in-game currency changes to track user behaviours. Once set the order cannot be changed without loss or corruption of data, but you can add extras up to 6 total currencies
+- ```startWithPublisherKey(Context, String)``` (Required): Initializes the yerdy SDK, to get your publisher key please visit [Yerdy](www.yerdy.com)
 ```
 @Override
 protected void onCreate(Bundle savedInstanceState) {
