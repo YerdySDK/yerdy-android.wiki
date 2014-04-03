@@ -11,3 +11,8 @@ Project API key is needed for manifest used as a sender ID, and the Server API k
 Make the necessary permissions and services changes for Yerdy to fully function
 
 [Manifest Changes](https://github.com/YerdySDK/yerdy-android/wiki/Manifest-Changes)
+
+###Make Necessary Code Changes
+[Eclipse Code Changes](https://github.com/YerdySDK/yerdy-android/wiki/Eclipse-Code-Changes)
+
+[Unity Code Changes](https://github.com/YerdySDK/yerdy-android/wiki/Unity-Code-Changes)
