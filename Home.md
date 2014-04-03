@@ -1,1 +1,2 @@
-Welcome to the yerdy-android wiki!
+Android SDK Integration Guide
+=============================
