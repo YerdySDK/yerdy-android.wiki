@@ -47,6 +47,6 @@ These permissions are used to allow Google Cloud Messaging (Google Push Messagin
             </intent-filter>
         </receiver>
         <service android:name="com.yerdy.services.push.gcm.GCMIntentService" />
-        <meta-data android:name="Yerdy_GCMSenderId" android:value="gcm:[GCM API Key]"/>
+        <meta-data android:name="Yerdy_GCMSenderId" android:value="gcm:[SenderID]"/>
 </application>
 ```
