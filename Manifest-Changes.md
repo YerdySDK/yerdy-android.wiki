@@ -28,7 +28,7 @@ These are required for the SDK to communicate with the Yerdy servers
 
 ### Google Cloud Messaging Permissions and Services
 These permissions are used to allow Google Cloud Messaging (Google Push Messaging) to fully function enhancing the Yerdy feature set
-[Getting Your GCM API Key](www.google.com)
+[Getting Your GCM API Key](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key)
 ```
 <permission android:name="[Your Package Name].permission.C2D_MESSAGE" android:protectionLevel="signature" />
 <uses-permission android:name="[Your Package Name].permission.C2D_MESSAGE" />
