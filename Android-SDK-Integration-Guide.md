@@ -1,9 +1,11 @@
-First step is to integrate the source code
+###Import Source Code or Jars
 [Integration with Eclipse](https://github.com/YerdySDK/yerdy-android/wiki/Integration-With-Eclipse)
 [Integration with Unity](https://github.com/YerdySDK/yerdy-android/wiki/Integration-With-Unity)
 
-Get Google Cloud Messaging Sender ID and Server API Key, adding the Sender ID to the manifest and the Server API key to the Yerdy Dashboard
+###Retrieve GCM Keys
+Project API key is needed for manifest used as a sender ID, and the Server API key is used by our servers and configured in the Yerdy Dashboard
 [GCM Keys](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key)
 
-Update Your Project's Manifest File
+###Update Your Manifest
+Make the necessary permissions and services changes for Yerdy to fully function
 [Manifest Changes](https://github.com/YerdySDK/yerdy-android/wiki/Manifest-Changes)
