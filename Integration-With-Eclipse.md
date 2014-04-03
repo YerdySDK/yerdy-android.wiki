@@ -1,5 +1,3 @@
-## Eclipse
-
 ### Android Library Project
 - Download SDK Source
 - In Eclipse: ```Import > Android > Existing Android Code into Workspace```
