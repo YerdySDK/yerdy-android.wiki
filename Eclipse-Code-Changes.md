@@ -113,7 +113,7 @@ public void handleReward(YRDReward reward) {
 ```
 
 ### Push Messaging
-```TODO: Document - Icon Customization```
+Everything needed to get push messaign working is mentionted in [GCM APi Key](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key) and [Manifest Changes](https://github.com/YerdySDK/yerdy-android/wiki/Manifest-Changes) beyond that however you can also customize the look of the push messages. Placing the neccessary variations of ```notification_icon.png``` in the ```res/drawable_____``` folders it will load the icons from your project instead of the SDK. 
 
 ### Event Tracking
 ```TODO: Document - Screen Examples```
