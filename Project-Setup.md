@@ -1,10 +1,10 @@
-## Android Library Project
+## As Android Library Project
 - Download SDK Source
 - In Eclipse: ```Import > Android > Existing Android Code into Workspace```
 - Browse to and import SDK Source
 - Reference to the SDK as a Android Library Project
 
-or
+#### or
 
 ## As jar files
 - add ```yerdy.jar``` and ```gcm.jar``` to your libs folder
