@@ -21,3 +21,28 @@ Enable "Google Cloud Messaging for Android" under "APIs & auth" if it is not alr
 ![]( https://raw.github.com/YerdySDK/yerdy-android/master/documentation/images/gcm_serverkey.png)
 - In the Yerdy Dashboard on the Account page you will find the entry for the API Key
 ![]( https://raw.github.com/YerdySDK/yerdy-android/master/documentation/images/gcm_dashboard.png)
+
+### Manifest Changes, Google Cloud Messaging Permissions and Services
+These permissions are used to allow Google Cloud Messaging (Google Push Messaging) to fully function enhancing the Yerdy feature set
+[Getting Your GCM API Key](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key)
+```
+<permission android:name="[Your Package Name].permission.C2D_MESSAGE" android:protectionLevel="signature" />
+<uses-permission android:name="[Your Package Name].permission.C2D_MESSAGE" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+<uses-permission android:name="android.permission.VIBRATE"/>
+<application ...>
+        <receiver
+            android:name="com.yerdy.services.push.gcm.GCMBroadcastRecieverEx"
+            android:permission="com.google.android.c2dm.permission.SEND" >
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+                <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
+                <!-- Must match package on OS level 10-15 -->
+                <category android:name="[Your Package Name]" />
+            </intent-filter>
+        </receiver>
+        <service android:name="com.yerdy.services.push.gcm.GCMIntentService" />
+        <meta-data android:name="Yerdy_GCMSenderId" android:value="gcm:[SenderID]"/>
+</application>
+```
