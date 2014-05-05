@@ -15,7 +15,7 @@ pass in `null` to most methods taking a placement.*
 
 ## Showing messages
 
-To show a message, simply call `showMessage:`, passing in a placement:
+To show a message, simply call `showMessage(Activity activity, String placement)`, passing in a placement:
 
 ```showMessage(Activity activity, String placement);```
 
