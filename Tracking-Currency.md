@@ -13,10 +13,12 @@ If you are integrating Yerdy into an existing app that has been released to the 
 
 You can register up to 6 currencies via the `configureCurrencies:` method.
 
-	// Currency 1 -> Gold
-	// Currency 2 -> Silver
-	// Currency 3 -> Bronze
-	[[Yerdy sharedYerdy] configureCurrencies:@[ @"Gold", @"Silver", @"Bronze" ]];
+```
+// Currency 1 -> Gold
+// Currency 2 -> Silver
+// Currency 3 -> Bronze
+Yerdy.getInstance().configureCurrencies(this, new String[] { "platinum", "gold", "silver", "copper" });
+```
 
 **Note:** The order of the currencies is important. You **MUST NOT** reorder them. However,
 you can append new currencies.  For example, if we add a new currency to our game in
