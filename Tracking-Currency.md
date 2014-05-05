@@ -7,7 +7,7 @@ Tracking currency in Yerdy requires 4 simple steps:
 3. [Reporting when users buy in-game items](#user-content-user-purchased-an-in-game-item)
 4. [Reporting when users buy an in-app purchase](#user-content-user-made-an-in-app-purchase)
 
-If you are integrating Yerdy into an existing app that has been released to the App Store, it's very important you read the [For Existing Apps](#user-content-for-existing-apps) section.
+If you are integrating Yerdy into an existing app that has been released to the Google Play Store or Amazon App Store, it's very important you read the [For Existing Apps](#user-content-for-existing-apps) section.
 
 ## Registering Currencies
 
