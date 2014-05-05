@@ -11,7 +11,7 @@ If you are integrating Yerdy into an existing app that has been released to the 
 
 ## Registering Currencies
 
-You can register up to 6 currencies via the `configureCurrencies:` method.
+You can register up to 6 currencies via the `configureCurrencies(Context context, String[] names)` method.
 
 ```
 // Currency 1 -> Gold
