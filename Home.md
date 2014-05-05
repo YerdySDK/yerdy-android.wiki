@@ -12,6 +12,9 @@ Setting up support for push notifications inside your app and in the dashboard.
 
 Adding necessary entries into the manifest to support Yerdy base functionality and other features.
 
+#### [Tracking Currency](wiki/Tracking Currency)
+
+Implementing reporting of the user's currency to Yerdy to allow you to track your game's economy.
 #### [Messaging](wiki/Messaging)
 
 Implementing support for displaying messages to your users.
