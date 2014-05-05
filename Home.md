@@ -1,6 +1,6 @@
 ## Eclipse Integration
 ###1. Import Source Code or Jars
-[Integration With Eclipse](https://github.com/YerdySDK/yerdy-android/wiki/Eclipse Import Library)
+[Eclipse Import Library](https://github.com/YerdySDK/yerdy-android/wiki/Eclipse Import Library)
 
 ###2. Retrieve GCM Keys
 Project API key is needed for manifest used as a sender ID, and the Server API key is used by our servers and configured in the Yerdy Dashboard
