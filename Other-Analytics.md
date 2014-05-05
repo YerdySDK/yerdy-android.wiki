@@ -1,0 +1,56 @@
+## Player Progression
+
+You can track a user's progression through your app by logging the milestones that the user passes.  For example, in an endless runner you might track a player's progression based on how far they run and how many enemies they kill.
+```
+// When the user runs 500m
+Yerdy.getInstance().playerProgression("distance", "500m");
+// When the user runs 1000m
+Yerdy.getInstance().playerProgression("distance", "1000m");
+// etc...
+
+// When the users kills 50 enemies
+Yerdy.getInstance().playerProgression("kills", "50");
+// When the users kills 100 enemies
+Yerdy.getInstance().playerProgression("kills", "100");
+// etc...
+```
+
+## Screen Visit Tracking
+
+You can track which screens your users visit via the ```logScreenVisit(String name)``` method.  For example, you could gain insight into which screens users frequent the most.
+```
+// When they visit the store
+Yerdy.getInstance().logScreenVisit("store");
+
+// When they visit the settings screen
+Yerdy.getInstance().logScreenVisit("settings");
+```
+
+## Custom Events
+
+Additionally, you can track events that are specific to your game and any parameters related to that event.  For example, in a puzzle game you may wish to see how many stars your users are getting.
+```
+Map<String, String> map = new HashMap<String, String>();
+map.put("Stars", "3");
+Yerdy.getInstance().logEvent("LevelComplete", map);
+```
+	
+**Note:** *The parameters keys & values are strings so you may need put some values into "buckets" before logging an event to get meaningful data.  For example:*
+```
+int points = 1244;
+String bucket = null;
+
+if(points <= 500)
+	bucket = "<= 500";
+else if(points > 500 && points <= 1000)
+	bucket = "500 - 1000";
+else if(points > 1000 && points <= 1500)
+	bucket = "1000 - 1500";
+else if(points > 1500)
+	bucket = "> 1500";
+
+Map<String, String> parameters = new HashMap<String, String>();
+parameters.put("Points", bucket);
+
+Yerdy.getInstance().logEvent("LevelComplete", parameters);
+```
