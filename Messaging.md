@@ -29,24 +29,23 @@ if(Yerdy.getInstance().isMessageAvailiable("launch"))
 
 You can implement the `YerdyMessageDelegate` protocol to handle events related to messages (for example, pausing the game while a message is visible).  For example, in our game's view controller, we could implement `YerdyMessageDelegate` and do something like this:
 
-	- (void)viewDidLoad
-	{
-		[super viewDidLoad];
-		
-		Yerdy *yerdy = [Yerdy sharedYerdy];
-		yerdy.messageDelegate = self;
-		[yerdy showMessage:nil];
-	}
-	
-	- (void)yerdy:(Yerdy *)yerdy willPresentMessageForPlacement:(NSString *)placement
-	{
-		[self pauseGame];
-	}
-	
-	- (void)yerdy:(Yerdy *)yerdy didDismissMessageForPlacement:(NSString *)placement
-	{
-		[self unpauseGame];
-	}
+```
+protected void onCreate(Bundle savedInstanceState) {
+...
+	Yerdy.getInstance().configureMessageDelegate(this);
+...
+}
+
+@Override
+public void willPresentMessageForPlacement(String placement) {
+	this.pauseGame();
+}
+
+@Override
+public void didDismissMessageForPlacement(String placement) {
+	this.unpauseGame();
+}
+```
 
 ## Handling message triggered rewards and purchases
 
