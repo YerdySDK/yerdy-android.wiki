@@ -11,7 +11,7 @@ completing a level to encourage users to complete a level daily.
 Some examples placements could include `launch`, `game_over`, `level_complete`, and `achievement_unlocked`
 
 **Note:** *Placements are optional. If you wish to show any message regardless of placement you can simply 
-pass in `nil` to most methods taking a placement.*
+pass in `null` to most methods taking a placement.*
 
 ## Showing messages
 
