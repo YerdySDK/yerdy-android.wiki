@@ -19,7 +19,7 @@ To show a message, simply call `showMessage:`, passing in a placement:
 
 ```showMessage(Activity activity, String placement);```
 
-If you wish to check if a message is available before trying to show one, you can use `isMessageAvailable:`:
+If you wish to check if a message is available before trying to show one, you can use `isMessageAvailiable(String placement)`:
 ```
 if(Yerdy.getInstance().isMessageAvailiable("launch"))
     Yerdy.getInstance().showMessage(this, "launch");}
