@@ -35,14 +35,16 @@ Yerdy supports three types of transactions:
 
 All three of these methods take a dictionary mapping currency names to their amounts.  For example:
 	
-	// 5 gold
-	@{ @"Gold" : @5 }
-	
-	// 10 gold, 5 silver
-	@{
-		@"Gold" : @10,
-		@"Silver" : @5,
-	}
+```
+// 5 gold
+Map<String, Integer> map = new HashMap<String, Integer>();
+map.put("Gold", 5);
+
+// 10 Gold, 5 Silver
+Map<String, Integer> map = new HashMap<String, Integer>();
+map.put("Gold", 10);
+map.put("Silver", 5);
+```
 	
 **Note:**  It's important you use the exact same currency names you registered earlier.
 
