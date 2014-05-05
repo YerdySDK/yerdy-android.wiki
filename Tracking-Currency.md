@@ -72,7 +72,7 @@ Yerdy.getInstance().purchasedItem(itemName, itemPrice);
 
 ### User made an in-app purchase
 
-When a user purchases an in-app purchase you should report that to Yerdy via the `-purchasedInApp:currencies:` method.:
+When a user purchases an in-app purchase you should report that to Yerdy via the `purchasedInApp([YRDPurchaseGoogle/YRDPurchaseAmazon], Map<String, Integer>)` method.:
 
 ```
 Map<String, Integer> earnedCurrencies = new HashMap<String, Integer>();
