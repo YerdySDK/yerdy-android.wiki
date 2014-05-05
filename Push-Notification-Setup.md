@@ -1,3 +1,5 @@
+## Push Notification Setup
+
 Go to [Google API Projects](https://console.developers.google.com/project) and create an API project if you don't already have one.
 
 ### Retrieve you Google Project Number
