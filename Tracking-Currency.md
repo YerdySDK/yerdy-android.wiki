@@ -72,34 +72,31 @@ Yerdy.getInstance().purchasedItem(itemName, itemPrice);
 
 ### User made an in-app purchase
 
-When a user purchases an in-app purchase you should report that to Yerdy via the `-purchasedInApp:currencies:` method.  You can do this right in your `SKPaymentQueueObserver`:
-	
-	- (void)paymentQueue:(SKPaymentQueue *)queue updatedTransactions:(NSArray *)transactions
-	{
-		for (SKPaymentTransaction *transaction in transactions) {
-			switch (transaction.transactionState) {
-				// ...
-				case SKPaymentTransactionStatePurchased:
-					YRDPurchase *purchase = [YRDPurchase purchaseWithTransaction:transaction];
-					NSDictionary *amount = @{
-						@"Gold" : @5,
-						@"Silver" : @10,
-						@"Bronze" : @15,
-					};
-					[[Yerdy sharedYerdy] purchasedInApp:purchase currencies:amount];
-					
-					[queue finishTransaction:transaction];
-					break;
-				// ...
-			}
-		}
-	}
+When a user purchases an in-app purchase you should report that to Yerdy via the `-purchasedInApp:currencies:` method.:
 
-If you have any in-app purchases that don't reward currency (for example, a "Remove Ads" product), you can pass in `nil` for the currencies or you can use the `purchasedInApp:` method.
+```
+Map<String, Integer> earnedCurrencies = new HashMap<String, Integer>();
+earnedCurrencies.put("Gold", 5);
+earnedCurrencies.put("Silver", 10);
+earnedCurrencies.put("Bronze", 15);
+Yerdy.getInstance().earnedCurrency(this, earnedCurrencies);
+Yerdy.getInstance().purchasedInApp([YRDPurchaseGoogle/YRDPurchaseAmazon], map);
+```
+
+#### Google
+```
+YRDPurchaseGoogle purchase = new YRDPurchaseGoogle("com.your.item.sku", [Real Currency Value], [Google Purchase Receipt], [Google Purchase Signature], [Test Purchase]);
+```
+#### Amazon
+```
+YRDPurchaseAmazon purchase = new YRDPurchaseAmazon("com.your.item.sku", [Real Currency Value], [Amazon Purchase Receipt], [Amazon User Name], [Test Purchase]);
+```
+
+If you have any in-app purchases that don't reward currency (for example, a "Remove Ads" product), you can pass in `null` for the currencies or you can use the `purchasedInApp(YRDPurchase purchase)` method.
 
 ## For Existing Apps
 
-If you are integrating Yerdy after you have released, you need to do a little extra work to ensure existing currency is tracked properly.  For existing users, you need to call `setExistingCurrenciesForPreYerdyUser:` with their current balance.  For example:
+If you are integrating Yerdy after you have released, you need to do a little extra work to ensure existing currency is tracked properly.  For existing users, you need to call `setExistingCurrenciesForPreYerdyUser(Map<String, Integer> currencies)` with their current balance.  For example:
 
 	- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 	{
