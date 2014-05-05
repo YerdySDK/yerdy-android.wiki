@@ -14,8 +14,7 @@ Adding necessary entries into the manifest to support Yerdy base functionality a
 
 #### [Messaging](wiki/Messaging)
 
-
-
+Implementing support for displaying messages to your users.
 
 #### [Java Code Changes](wiki/Java Code Changes)
 
