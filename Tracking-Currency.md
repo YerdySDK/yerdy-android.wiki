@@ -52,11 +52,12 @@ map.put("Silver", 5);
 
 When a user earns currency in your game (for example, when they complete a mission) you should report that to Yerdy via the `earnedCurrencies:` method:
 
-	NSDictionary *earnedAmounts = @{
-		@"Gold" : @10,
-		@"Silver" : @5,
-	};
-	[[Yerdy sharedYerdy] earnedCurrencies:earnedAmounts];
+```
+Map<String, Integer> earnedCurrencies = new HashMap<String, Integer>();
+earnedCurrencies.put("Gold", 10);
+earnedCurrencies.put("Silver", 5);
+Yerdy.getInstance().earnedCurrency(this, earnedCurrencies);
+```
 
 ### User purchased an in-game item
 
