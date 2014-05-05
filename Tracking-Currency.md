@@ -63,11 +63,12 @@ Yerdy.getInstance().earnedCurrency(this, earnedCurrencies);
 
 When a user purchases an in-game item (for example, when they buy a powerup with your in-game currency) you should report that to Yerdy via the `-purchasedItem:withCurrencies:` method:
 
-	NSString *itemName = @"Superboost";
-	NSDictionary *itemPrice = @{
-		@"Silver" : @5,
-	};
-	[[Yerdy sharedYerdy] purchasedItem:itemName withCurrencies:itemPrice];
+```
+String itemName = "Superboost";
+Map<String, Integer> itemPrice = new HashMap<String, Integer>();
+itemPrice.put("Silver", 5);
+Yerdy.getInstance().purchasedItem(itemName, itemPrice);
+```
 
 ### User made an in-app purchase
 
