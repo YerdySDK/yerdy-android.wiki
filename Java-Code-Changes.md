@@ -1,17 +1,3 @@
-
-### In Game Currencies
-```TODO: Document```
-
-### Virtual Goods Purchase Tracking
-```TODO: Document```
-
-### In App Purchase Tracking
-```TODO: Document - Purchasing overall```
-#### Google
-```TODO: Document - Example Google Purchase```
-#### Amazon
-```TODO: Document - Example Amazon Purchase```
-
 ### Event Tracking
 #### Player Progression Events
 Milestones are grouped by category. For example, you may have a ‘map’ category and your milestones could be ‘unlocked world 1’, ‘unlocked world 2’, ‘unlocked world 3’, etc…
