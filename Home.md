@@ -1,8 +1,8 @@
-### [Project Setup](https://github.com/YerdySDK/yerdy-android/wiki/Project Setup)
+## Integration Guide
+
+#### [Project Setup](https://github.com/YerdySDK/yerdy-android/wiki/Project Setup)
 
 Adding the Yerdy library to your Eclipse project.
-
-###1. Import Source Code or Jars
 
 
 ###2. Retrieve GCM Keys
