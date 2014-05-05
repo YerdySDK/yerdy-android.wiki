@@ -12,6 +12,11 @@ Setting up support for push notifications inside your app and in the dashboard.
 
 Adding necessary entries into the manifest to support Yerdy base functionality and other features.
 
+#### [Messaging](wiki/Messaging)
+
+
+
+
 #### [Java Code Changes](wiki/Java Code Changes)
 
 Adding necessary entries into the java file to support Yerdy base functionality and other features.
