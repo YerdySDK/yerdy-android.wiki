@@ -19,6 +19,6 @@ Implementing reporting of the user's currency to Yerdy to allow you to track you
 
 Implementing support for displaying messages to your users.
 
-#### [Java Code Changes](wiki/Java Code Changes)
+#### [Other Analytics](wiki/Other Analytics)
 
-Adding necessary entries into the java file to support Yerdy base functionality and other features.
+Setting up other analytics, including tracking player progression and which screens your users visit most often.
