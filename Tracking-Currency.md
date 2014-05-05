@@ -29,9 +29,9 @@ a later release, we would update the array to:
 
 Yerdy supports three types of transactions:
 
-- User earned currency (```earnedCurrency(Context context, Map<String, Integer> currencies)```)
-- User purchased an in game item (```purchasedItem(String item, Map<String, Integer> currencies)```)
-- User made an in-app purchase (```purchasedInApp(YRDPurchase purchase, Map<String, Integer> currencies)```)
+- User earned currency ```earnedCurrency(Context context, Map<String, Integer> currencies)```
+- User purchased an in game item ```purchasedItem(String item, Map<String, Integer> currencies)```
+- User made an in-app purchase ```purchasedInApp(YRDPurchase purchase, Map<String, Integer> currencies)```
 
 All three of these methods take a Map<String,Integer> mapping currency names to their amounts.  For example:
 	
@@ -50,7 +50,7 @@ map.put("Silver", 5);
 
 ### User earned currency
 
-When a user earns currency in your game (for example, when they complete a mission) you should report that to Yerdy via the `earnedCurrencies:` method:
+When a user earns currency in your game (for example, when they complete a mission) you should report that to Yerdy via the `earnedCurrency(Context context, Map<String, Integer> currencies)` method:
 
 ```
 Map<String, Integer> earnedCurrencies = new HashMap<String, Integer>();
