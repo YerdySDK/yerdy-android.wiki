@@ -17,21 +17,21 @@ You can register up to 6 currencies via the `configureCurrencies:` method.
 // Currency 1 -> Gold
 // Currency 2 -> Silver
 // Currency 3 -> Bronze
-Yerdy.getInstance().configureCurrencies(this, new String[] { "platinum", "gold", "silver", "copper" });
+Yerdy.getInstance().configureCurrencies(this, new String[] { "Gold", "Silver", "Bronze"});
 ```
 
 **Note:** The order of the currencies is important. You **MUST NOT** reorder them. However,
 you can append new currencies.  For example, if we add a new currency to our game in
 a later release, we would update the array to:
-`@[ @"Gold", @"Silver", @"Bronze", @"Rubies" ]`
+```{ "Gold", "Silver", "Bronze", "Rubies" }```
 
 ## Reporting In-Game Currency Transactions
 
 Yerdy supports three types of transactions:
 
-- User earned currency (`earnedCurrencies:`)
-- User purchased an in game item (`purchasedItem:withCurrencies:`)
-- User made an in-app purchase (`purchasedInApp:currencies:`)
+- User earned currency (```earnedCurrencies:```)
+- User purchased an in game item (```purchasedItem:withCurrencies:```)
+- User made an in-app purchase (```purchasedInApp:currencies:```)
 
 All three of these methods take a dictionary mapping currency names to their amounts.  For example:
 	
