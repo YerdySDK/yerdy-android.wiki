@@ -12,7 +12,5 @@ Setting up support for push notifications inside your app and in the dashboard.
 
 Adding necessary entries into the manifest to support Yerdy base functionality and other features.
 
-###4. Make Necessary Code Changes
-[Eclipse Code Changes](https://github.com/YerdySDK/yerdy-android/wiki/Eclipse-Code-Changes)
-
-## Unity Integration
+#### [Java Code Changes](wiki/Java Code Changes)
+[Java Code Changes](wiki/Java Code Changes)
