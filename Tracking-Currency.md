@@ -72,7 +72,7 @@ Yerdy.getInstance().purchasedItem(itemName, itemPrice);
 
 ### User made an in-app purchase
 
-When a user purchases an in-app purchase you should report that to Yerdy via the `purchasedInApp([YRDPurchaseGoogle/YRDPurchaseAmazon], Map<String, Integer>)` method.:
+When a user purchases an in-app purchase you should report that to Yerdy via the `purchasedInApp(YRDPurchase purchase, Map<String, Integer> currencies)` method.:
 
 ```
 Map<String, Integer> earnedCurrencies = new HashMap<String, Integer>();
@@ -98,21 +98,17 @@ If you have any in-app purchases that don't reward currency (for example, a "Rem
 
 If you are integrating Yerdy after you have released, you need to do a little extra work to ensure existing currency is tracked properly.  For existing users, you need to call `setExistingCurrenciesForPreYerdyUser(Map<String, Integer> currencies)` with their current balance.  For example:
 
-	- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
-	{
-    	// Yerdy setup, currency registration, etc...
-		
-		NSUserDefaults *defaults = [NSUserDefaults standardUserDefaults];
-		
-		// check if the "Gold" defaults key exists to see if they are a pre-Yerdy user
-    	if ([defaults objectForKey:@"Gold"] && ![defaults boolForKey:@"SetupYerdyUser"]) {
-    		// user has existing currency but it hasn't been reported to Yerdy
-    		NSNumber *gold = [defaults objectForKey:@"Gold"];
-    		NSDictionary *currency = @{ @"Gold" : gold };
-    		[[Yerdy sharedYerdy] setExistingCurrenciesForPreYerdyUser:currency];
-    	}
-    	
-    	// set to YES so that we don't run the above code again (whether 
-    	// or not they had the app before Yerdy integration)
-    	[defaults setBool:YES forKey:@"SetupYerdyUser"];
+```
+// Yerdy setup, currency registration, etc...
+boolean reportedUserToYerdy = ...;
+if(!reportedUserToYerdy) {
+	Object userCurrencies = ...;
+	// check if the user already has Gold Currencies to see if they are a pre-Yerdy user
+	if (userCurrencies.Gold > 0) {
+		Map<String, Integer> currencies = new HashMap<String, Integer>();
+		currencies.put("Gold", userCurrencies.Gold);
+		Yerdy.getInstance().setExistingCurrenciesForPreYerdyUser(currencies);
 	}
+}
+reportedUserToYerdy = true;
+```
