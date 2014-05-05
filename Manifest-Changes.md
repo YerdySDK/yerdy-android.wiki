@@ -8,10 +8,9 @@ Adding the Yerdy library to your Eclipse project.
 
 Setting up support for push notifications inside your app and in the dashboard.
 
-###3. Update Your Manifest
-Make the necessary permissions and services changes for Yerdy to fully function
+#### [Android Manifest Changes](wiki/Android Manifest Changes)
 
-[Eclipse Manifest Changes](https://github.com/YerdySDK/yerdy-android/wiki/Eclipse Manifest Changes)
+Adding necessary entries into the manifest to support Yerdy base functionality and other features.
 
 ###4. Make Necessary Code Changes
 [Eclipse Code Changes](https://github.com/YerdySDK/yerdy-android/wiki/Eclipse-Code-Changes)
