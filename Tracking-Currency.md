@@ -33,7 +33,7 @@ Yerdy supports three types of transactions:
 - User purchased an in game item (```purchasedItem(String item, Map<String, Integer> currencies)```)
 - User made an in-app purchase (```purchasedInApp(YRDPurchase purchase, Map<String, Integer> currencies)```)
 
-All three of these methods take a dictionary mapping currency names to their amounts.  For example:
+All three of these methods take a Map<String,Integer> mapping currency names to their amounts.  For example:
 	
 ```
 // 5 gold
@@ -61,7 +61,7 @@ Yerdy.getInstance().earnedCurrency(this, earnedCurrencies);
 
 ### User purchased an in-game item
 
-When a user purchases an in-game item (for example, when they buy a powerup with your in-game currency) you should report that to Yerdy via the `-purchasedItem:withCurrencies:` method:
+When a user purchases an in-game item (for example, when they buy a powerup with your in-game currency) you should report that to Yerdy via the `purchasedItem(String item, Map<String, Integer> currencies)` method:
 
 ```
 String itemName = "Superboost";
