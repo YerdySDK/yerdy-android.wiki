@@ -17,15 +17,13 @@ pass in `nil` to most methods taking a placement.*
 
 To show a message, simply call `showMessage:`, passing in a placement:
 
-	[[Yerdy sharedYerdy] showMessage:@"launch"];
+```showMessage(Activity activity, String placement);```
 
-If you wish to check if a messsage is available before trying to show one, you can use `isMessageAvailable:`:
-
-	if ([[Yerdy sharedYerdy] isMessageAvailable:@"launch"]) {
-		[[Yerdy sharedYerdy] showMessage:@"launch"];
-	} else {
-		NSLog(@"No message available");
-	}
+If you wish to check if a message is available before trying to show one, you can use `isMessageAvailable:`:
+```
+if(Yerdy.getInstance().isMessageAvailiable("launch"))
+    Yerdy.getInstance().showMessage(this, "launch");}
+```
 
 ## Delegate methods
 
