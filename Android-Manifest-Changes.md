@@ -22,7 +22,7 @@ These are required for the SDK to communicate with the Yerdy servers
 	<service android:name="com.yerdy.services.purchases.YRDReportIAPService"/>
 	<service android:name="com.yerdy.services.purchases.YRDReportVirtualPurchaseService"/>
 	<service android:name="com.yerdy.services.core.YRDCounterService"/>
-		<receiver android:name="com.yerdy.services.push.YRDLocalReceiver"/>
+	<receiver android:name="com.yerdy.services.push.YRDLocalReceiver"/>
 </application>
 ```
 
