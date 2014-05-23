@@ -26,6 +26,29 @@ Yerdy.getInstance().logScreenVisit("store");
 Yerdy.getInstance().logScreenVisit("settings");
 ```
 
+## Ad Network Tracking
+
+You can track the health of the various ad networks integrated into your app via the `logAdRequest(String network)` and `logAdFill(String network)` methods.  Simply call `logAdRequest` with the name of the ad network when you request an ad, and then call `logAdFill` if/when that ad is filled.
+
+**Note:** *You must pass in the exact same name to the `logAdRequest` and the `logAdFill` methods for Yerdy to match up the requests & fills*
+```
+public void requestAd() {
+	String networkName = "SampleAd";
+
+	_interstitial = new SampleAdNetwork();
+	Yerdy.getInstance().logAdRequest(networkName);
+	_interstitial.requestAd(new SampleAdNetworkHandler() {
+		@Override
+		public void interstitialAdDidLoad() {
+			Yerdy.getInstance().logAdRequest(networkName);
+		}
+	}
+}
+```
+
+**Note:** *This is targeted towards use with interstitial ads, however it could also be applied to other types of ads as well. Just make sure you have at most one call to `logAdFill` per call to `logAdRequest`*
+
+
 ## Custom Events
 
 Additionally, you can track events that are specific to your game and any parameters related to that event.  For example, in a puzzle game you may wish to see how many stars your users are getting.
