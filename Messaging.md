@@ -53,9 +53,10 @@ The `YerdyMessageDelegate` protocol contains methods some additional methods for
 
 ### Rewards
 
-Messages may contain rewards for the user.  For example, you could reward all players with some extra currency for playing on a certain day.  To handle this inside the app, you need to implement the ```handleReward(YRDReward reward)``` delegate method.  For example:
+Messages may contain rewards for the user.  For example, you could reward all players with some extra currency for playing on a certain day.  To handle this inside the app, you need to implement the `handleReward(YRDReward reward)` delegate method.  For example:
 
-```@Override
+```
+@Override
 public void handleReward(YRDReward reward) {
     // 'rewards' is a dictionary contain reward names & amounts, like:
     // { "bricks" : 5 }
@@ -71,7 +72,8 @@ public void handleReward(YRDReward reward) {
             InventoryManager.addItem(rewardItem.getName(), rewardItem.getAmount());
         }
     }
-}```
+}
+```
 
 ### In App Purchases
 
@@ -84,29 +86,34 @@ public void handleInAppPurchase(YRDInAppPurchase purchase) {
     // For example, if you have a class 'InAppManager' used for handling in app purchases,
     // you could do something like:
     startInAppPurchase(purchase.getProductIdentifier());
-}```
+}
+```
 
 ### Item Purchases
 
 In addition to in app purchases, you can trigger in-game item purchases via messages.  For example, you could setup an action in the Yerdy dashboard that prompts the user to purchase a newly released item.  To support this, you need to implement the `handleItemPurchase(YRDItemPurchase purchase)` delegate method.  For example:
 
-```@Override
+```
+@Override
 public void handleItemPurchase(YRDItemPurchase purchase) {
     // 'purchase' contains a product identifier you can use to start an in-game item purchase
     // For example, if you have a class 'StoreManager' used for purchasing in game items,
     // you could do something like:
     startItemPurchase(purchase.getItem());
-}```
+}
+```
 
 ### Navigation Events
 
 Messages can also trigger navigation events.  For example, you can setup an action in the Yerdy dashboard that sends users to the store screen inside your game.  To handle this, you'll need to implement the `handleNavigation(String screen)`
 
-```@Override
+```
+@Override
 public void handleNavigation(String screen) {
     if(screen.equals("store")) {
         openStoreScreen();
     } else {
         //Handle Other Screens...
     }
-}```
+}
+```
