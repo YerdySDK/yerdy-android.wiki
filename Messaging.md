@@ -53,9 +53,9 @@ The `YerdyMessageDelegate` protocol contains methods some additional methods for
 
 ### Rewards
 
-Messages may contain rewards for the user.  For example, you could reward all players with some extra currency for playing on a certain day.  To handle this inside the app, you need to implement the `handleReward(YRDReward reward)` delegate method.  For example:
-```
-@Override
+Messages may contain rewards for the user.  For example, you could reward all players with some extra currency for playing on a certain day.  To handle this inside the app, you need to implement the ```handleReward(YRDReward reward)``` delegate method.  For example:
+
+```@Override
 public void handleReward(YRDReward reward) {
     // 'rewards' is a dictionary contain reward names & amounts, like:
     // { "bricks" : 5 }
