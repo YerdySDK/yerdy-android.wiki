@@ -1,6 +1,6 @@
 ## Push Notification Setup
 
-Go to [Google API Projects](https://console.developers.google.com/project) and create an API project if you don't already have one. You don't need a Sender ID (Google Project Number) for each application you can use the same Sender ID across multiple applications. 
+Go to [Google API Projects](https://console.developers.google.com/project) and create an API project if you don't already have one. You don't need a new Sender ID (Google Project Number) and GCM API Key for each application you can use the same values across multiple applications. 
 
 ## Retrieve you Google Project Number
 The Project Number visible on the Overview tab is your Sender ID this needs to be put into the manifest.
