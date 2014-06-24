@@ -26,12 +26,13 @@ Enable "Google Cloud Messaging for Android" under "APIs & auth" if it is not alr
 These permissions are used to allow Google Cloud Messaging (Google Push Messaging) to fully function enhancing the Yerdy feature set
 [Getting Your GCM API Key](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key)
 ```
-<permission android:name="[Your Package Name].permission.C2D_MESSAGE" android:protectionLevel="signature" />
-<uses-permission android:name="[Your Package Name].permission.C2D_MESSAGE" />
-<uses-permission android:name="android.permission.WAKE_LOCK" />
-<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
-<uses-permission android:name="android.permission.VIBRATE"/>
-<application ...>
+<manifest>
+    <permission android:name="[Your Package Name].permission.C2D_MESSAGE" android:protectionLevel="signature" />
+    <uses-permission android:name="[Your Package Name].permission.C2D_MESSAGE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <application ...>
         <receiver
             android:name="com.yerdy.services.push.gcm.GCMBroadcastRecieverEx"
             android:permission="com.google.android.c2dm.permission.SEND" >
@@ -44,7 +45,8 @@ These permissions are used to allow Google Cloud Messaging (Google Push Messagin
         </receiver>
         <service android:name="com.yerdy.services.push.gcm.GCMIntentService" />
         <meta-data android:name="Yerdy_GCMSenderId" android:value="gcm:[SenderID]"/>
-</application>
+    </application>
+</manifest>
 ```
 
 ## Icon Customization
