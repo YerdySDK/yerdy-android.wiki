@@ -1,6 +1,6 @@
 ## Push Notification Setup
 
-Go to [Google API Projects](https://console.developers.google.com/project) and create an API project if you don't already have one.
+Go to [Google API Projects](https://console.developers.google.com/project) and create an API project if you don't already have one for your company.
 
 ## Retrieve you Google Project Number
 The Project Number visible on the Overview tab is your Sender ID this needs to be put into the manifest.
