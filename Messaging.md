@@ -13,6 +13,14 @@ Some examples placements could include `launch`, `game_over`, `level_complete`, 
 **Note:** *Placements are optional. If you wish to show any message regardless of placement you can simply 
 pass in `null` to most methods taking a placement.*
 
+### Placement Failovers
+
+If the user clicks “cancel” (or “ok” on a non actionable message), we try and show another message for that placement (until we run out of messages). You can set a limit here. (for example, if you wanted to only show 1 message no matter what, you can call:
+`Yerdy.getInstance().setMaxFailoverCount(0, "myPlacement")`
+
+If you would like to apply it to all placements in your app, pass in null for placement:
+`Yerdy.getInstance().setMaxFailoverCount(0, null)`
+
 ## Showing messages
 
 To show a message, simply call `showMessage(Activity activity, String placement)`, passing in a placement:
