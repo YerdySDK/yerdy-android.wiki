@@ -1,41 +1,52 @@
 ### Required Permissions
 These permissions are required for basic functionality of the Yerdy SDK
 ```
-<uses-permission android:name="android.permission.READ_PHONE_STATE"/>
-<uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
-<uses-permission android:name="android.permission.INTERNET"/>
-<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<manifest>    
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <application ...></application>
+</manifest>
 ```
 
 Yerdy optionally can validate against the Google Licensing Validation Library validating download. We keep track of this data but we do not prevent the application from continue to execute on failed validation.
 ```
-<uses-permission android:name="com.android.vending.CHECK_LICENSE" />
+<manifest>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE" />
+
+    <application ...></application>
+</manifest>
 ```
 
 ### Services
 These are required for the SDK to communicate with the Yerdy servers
 ```
-<application ...>
-	<service android:name="com.yerdy.services.launch.YRDLaunchService"/>
-	<service android:name="com.yerdy.services.messaging.YRDMessagingService"/>
-	<service android:name="com.yerdy.services.messaging.YRDMessageReportService"/>
-	<service android:name="com.yerdy.services.purchases.YRDReportIAPService"/>
-	<service android:name="com.yerdy.services.purchases.YRDReportVirtualPurchaseService"/>
-	<service android:name="com.yerdy.services.core.YRDCounterService"/>
-	<receiver android:name="com.yerdy.services.push.YRDLocalReceiver"/>
-</application>
+<manifest>
+    <application ...>
+        <service android:name="com.yerdy.services.launch.YRDLaunchService"/>
+        <service android:name="com.yerdy.services.messaging.YRDMessagingService"/>
+        <service android:name="com.yerdy.services.messaging.YRDMessageReportService"/>
+        <service android:name="com.yerdy.services.purchases.YRDReportIAPService"/>
+        <service android:name="com.yerdy.services.purchases.YRDReportVirtualPurchaseService"/>
+        <service android:name="com.yerdy.services.core.YRDCounterService"/>
+        <receiver android:name="com.yerdy.services.push.YRDLocalReceiver"/>
+    </application>
+</manifest>
 ```
 
 ### Google Cloud Messaging Permissions and Services
 These permissions are used to allow Google Cloud Messaging (Google Push Messaging) to fully function enhancing the Yerdy feature set
 [Getting Your GCM API Key](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key)
 ```
-<permission android:name="[Your Package Name].permission.C2D_MESSAGE" android:protectionLevel="signature" />
-<uses-permission android:name="[Your Package Name].permission.C2D_MESSAGE" />
-<uses-permission android:name="android.permission.WAKE_LOCK" />
-<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
-<uses-permission android:name="android.permission.VIBRATE"/>
-<application ...>
+<manifest>
+    <permission android:name="[Your Package Name].permission.C2D_MESSAGE" android:protectionLevel="signature" />
+    <uses-permission android:name="[Your Package Name].permission.C2D_MESSAGE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <application ...>
         <receiver
             android:name="com.yerdy.services.push.gcm.GCMBroadcastRecieverEx"
             android:permission="com.google.android.c2dm.permission.SEND" >
@@ -48,5 +59,6 @@ These permissions are used to allow Google Cloud Messaging (Google Push Messagin
         </receiver>
         <service android:name="com.yerdy.services.push.gcm.GCMIntentService" />
         <meta-data android:name="Yerdy_GCMSenderId" android:value="gcm:[SenderID]"/>
-</application>
+    </application>
+</
 ```
