@@ -1,3 +1,5 @@
+***NOTE:*** Some of these Manifest changes you may have already applied in previous steps. They are all listed here for easier modification of the Android manifest.
+
 ### Required Permissions
 These permissions are required for basic functionality of the Yerdy SDK
 ```
