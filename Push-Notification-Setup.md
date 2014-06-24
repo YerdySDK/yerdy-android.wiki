@@ -48,4 +48,4 @@ These permissions are used to allow Google Cloud Messaging (Google Push Messagin
 ```
 
 ## Icon Customization
-You can customize the look of the push message icons that display on the device. Placing the necessary variations of ```notification_icon.png``` in the ```res/drawable_____``` folders it will load the icons from your project instead of the SDK. 
+You can customize the look of the push message icons that display on the device. Placing the necessary variations of ```notification_icon.png``` in the ```res/drawable_____``` folders will load the icons from your project instead of the SDK. 
