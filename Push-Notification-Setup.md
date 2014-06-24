@@ -23,8 +23,7 @@ Enable "Google Cloud Messaging for Android" under "APIs & auth" if it is not alr
 ![]( https://raw.github.com/YerdySDK/yerdy-android/master/documentation/images/gcm_dashboard.png)
 
 ## Manifest Changes, Google Cloud Messaging Permissions and Services
-These permissions are used to allow Google Cloud Messaging (Google Push Messaging) to fully function enhancing the Yerdy feature set
-[Getting Your GCM API Key](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key)
+These permissions are used to allow Google Cloud Messaging (Google Push Messaging) to fully function enhancing the Yerdy feature set.
 ```
 <manifest>
     <permission android:name="[Your Package Name].permission.C2D_MESSAGE" android:protectionLevel="signature" />
