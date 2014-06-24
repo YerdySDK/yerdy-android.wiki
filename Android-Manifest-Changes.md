@@ -60,5 +60,5 @@ These permissions are used to allow Google Cloud Messaging (Google Push Messagin
         <service android:name="com.yerdy.services.push.gcm.GCMIntentService" />
         <meta-data android:name="Yerdy_GCMSenderId" android:value="gcm:[SenderID]"/>
     </application>
-</
+</manifest>
 ```
