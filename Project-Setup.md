@@ -20,6 +20,8 @@
 - ```configureCurrencies(Context, String[])``` (Recomended): Yerdy uses in-game currency changes to track user behaviours. Once set the order cannot be changed without loss or corruption of data, but you can add extras up to 6 total currencies
 - ```startWithPublisherKey(Context, String)``` (Required): Initializes the yerdy SDK, to get your publisher key please visit [Yerdy](www.yerdy.com)
 ```
+	***NOTE:*** You can find your publisher key in the Yerdy dashboard on the [Account Settings](http://dashboard.yerdy.com/dashboard/account/) page under **Company Details**.
+
 @Override
 protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
@@ -59,3 +61,6 @@ protected void onDestroy() {
     Yerdy.getInstance().onDestroy();
 }
 ```
+
+## Register and Approve
+Build and run your application so it can register itself with the Yerdy servers. Then navigate to the [Manage](http://dashboard.yerdy.com/dashboard/manage/) page in the Yerdy dashboard to approve your app.
