@@ -35,6 +35,7 @@ Go to [Obtaining Amazon Device Messaging Credentials](https://developer.amazon.c
 
 ### Retrieve you Amazon API Keys
 After following the steps above to generate your Amazon API keys they need to be copied into the configuration section of the dashboard for the application.
+![]( https://raw.github.com/YerdySDK/yerdy-android/master/documentation/images/ADM-Credentials.png)
 
 ### Manifest Changes, Amazon Device Messaging Permissions and Services
 Make the required [ADM Manifest Changes](https://github.com/YerdySDK/yerdy-android/wiki/Android-Manifest-Changes#amazon-device-messaging-permissions-and-services)
