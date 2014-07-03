@@ -75,19 +75,19 @@ These permissions are used to allow Amazon Device Messaging to fully function en
 	<uses-permission android:name="com.amazon.device.messaging.permission.RECEIVE" />
 	<uses-permission android:name="android.permission.WAKE_LOCK" />
     <application ...>
-	<amazon:enable-feature android:name="com.amazon.device.messaging" android:required="false"/>
-	<service android:name="com.yerdy.services.push.adm.ADMIntentService" android:exported="false" />
-	<receiver android:name="com.yerdy.services.push.adm.ADMIntentService$ADMBroadcastReciever"
-		android:permission="com.amazon.device.messaging.permission.SEND" >
-	 
-		<!-- To interact with ADM, your app must listen for the following intents. -->
-		<intent-filter>
-			<action android:name="com.amazon.device.messaging.intent.REGISTRATION" />
-			<action android:name="com.amazon.device.messaging.intent.RECEIVE" />
-			<!-- Replace the name in the category tag with your app's package name. -->
-			<category android:name="[Your package name]" />
-		</intent-filter>
-	</receiver>
+        <amazon:enable-feature android:name="com.amazon.device.messaging" android:required="false"/>
+        <service android:name="com.yerdy.services.push.adm.ADMIntentService" android:exported="false" />
+        <receiver android:name="com.yerdy.services.push.adm.ADMIntentService$ADMBroadcastReciever"
+            android:permission="com.amazon.device.messaging.permission.SEND" >
+
+            <!-- To interact with ADM, your app must listen for the following intents. -->
+            <intent-filter>
+                <action android:name="com.amazon.device.messaging.intent.REGISTRATION" />
+                <action android:name="com.amazon.device.messaging.intent.RECEIVE" />
+                <!-- Replace the name in the category tag with your app's package name. -->
+                <category android:name="[Your package name]" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>
 ```
