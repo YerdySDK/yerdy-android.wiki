@@ -91,3 +91,8 @@ These permissions are used to allow Amazon Device Messaging to fully function en
     </application>
 </manifest>
 ```
+
+You also need to add the Amazon XML namespace to the root manifest tag. 
+```
+<manifest ... xmlns:amazon="http://schemas.amazon.com/apk/res/android">
+```
