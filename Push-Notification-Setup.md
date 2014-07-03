@@ -54,6 +54,7 @@ These permissions are used to allow Google Cloud Messaging (Google Push Messagin
 ```
 
 ## Amazon
+Go to [Obtaining Amazon Device Messaging Credentials](https://developer.amazon.com/public/apis/engage/device-messaging/tech-docs/02-obtaining-adm-credentials) and follow the directions on how to retrieve your ADM credentials.
 
 ## Icon Customization
 You can customize the look of the push message icons that display on the device. Placing the necessary variations of ```notification_icon.png``` in the ```res/drawable_____``` folders will load the icons from your project instead of the SDK. 
