@@ -33,5 +33,11 @@ Make the required [GCM Manifest Changes](https://github.com/YerdySDK/yerdy-andro
 ## Amazon
 Go to [Obtaining Amazon Device Messaging Credentials](https://developer.amazon.com/public/apis/engage/device-messaging/tech-docs/02-obtaining-adm-credentials) and follow the directions on how to retrieve your ADM credentials.
 
+### Retrieve you Amazon API Keys
+After following the steps above to generate your Amazon API keys they need to be copied into the configuration section of the dashboard for the application.
+
+### Manifest Changes, Amazon Device Messaging Permissions and Services
+Make the required [ADM Manifest Changes](https://github.com/YerdySDK/yerdy-android/wiki/Android-Manifest-Changes#amazon-device-messaging-permissions-and-services)
+
 ## Icon Customization
 You can customize the look of the push message icons that display on the device. Placing the necessary variations of ```notification_icon.png``` in the ```res/drawable_____``` folders will load the icons from your project instead of the SDK. 
