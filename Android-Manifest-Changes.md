@@ -64,3 +64,30 @@ These permissions are used to allow Google Cloud Messaging (Google Push Messagin
     </application>
 </manifest>
 ```
+
+### Amazon Device Messaging Permissions and Services
+These permissions are used to allow Amazon Device Messaging to fully function enhancing the Yerdy feature set
+[Getting Your Amazon API Keys](https://github.com/YerdySDK/yerdy-android/wiki/GCM-API-Key)
+```
+<manifest>
+	<permission android:name="[Your Package Name].permission.RECEIVE_ADM_MESSAGE" android:protectionLevel="signature" />
+	<uses-permission android:name="[Your Package Name].permission.RECEIVE_ADM_MESSAGE" />
+	<uses-permission android:name="com.amazon.device.messaging.permission.RECEIVE" />
+	<uses-permission android:name="android.permission.WAKE_LOCK" />
+    <application ...>
+	<amazon:enable-feature android:name="com.amazon.device.messaging" android:required="false"/>
+	<service android:name="com.yerdy.services.push.adm.ADMIntentService" android:exported="false" />
+	<receiver android:name="com.yerdy.services.push.adm.ADMIntentService$ADMBroadcastReciever"
+		android:permission="com.amazon.device.messaging.permission.SEND" >
+	 
+		<!-- To interact with ADM, your app must listen for the following intents. -->
+		<intent-filter>
+			<action android:name="com.amazon.device.messaging.intent.REGISTRATION" />
+			<action android:name="com.amazon.device.messaging.intent.RECEIVE" />
+			<!-- Replace the name in the category tag with your app's package name. -->
+			<category android:name="[Your package name]" />
+		</intent-filter>
+	</receiver>
+    </application>
+</manifest>
+```
