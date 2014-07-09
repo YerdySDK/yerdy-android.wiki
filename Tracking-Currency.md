@@ -98,17 +98,19 @@ If you have any in-app purchases that don't reward currency (for example, a "Rem
 
 If you are integrating Yerdy after you have released, you need to do a little extra work to ensure existing currency is tracked properly.  For existing users, you need to call `setExistingCurrenciesForPreYerdyUser(Map<String, Integer> currencies)` with their current balance.  For example:
 
-```
-// Yerdy setup, currency registration, etc...
-boolean reportedUserToYerdy = ...;
-if(!reportedUserToYerdy) {
-	Object userCurrencies = ...;
-	// check if the user already has Gold Currencies to see if they are a pre-Yerdy user
-	if (userCurrencies.Gold > 0) {
-		Map<String, Integer> currencies = new HashMap<String, Integer>();
-		currencies.put("Gold", userCurrencies.Gold);
-		Yerdy.getInstance().setExistingCurrenciesForPreYerdyUser(currencies);
+
+	// Yerdy setup, currency registration, etc...
+	
+	boolean reportedUserToYerdy = ...; // load from disk/preferences
+	if(!reportedUserToYerdy) {
+		Object userCurrencies = ...; // load user's currency from disk or wherever they are stored
+		// if user has currencies, it means they have played before
+		if (userCurrencies != null) {
+			Map<String, Integer> currencies = new HashMap<String, Integer>();
+			currencies.put("Gold", userCurrencies.Gold);
+			Yerdy.getInstance().setExistingCurrenciesForPreYerdyUser(currencies);
+		}
+		
+		// this should be written to disk/preferences to prevent the above code running again
+		reportedUserToYerdy = true;
 	}
-}
-reportedUserToYerdy = true;
-```
