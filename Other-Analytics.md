@@ -2,16 +2,20 @@
 
 You can track a user's progression through your app by logging the milestones that the user passes.  For example, in an endless runner you might track a player's progression based on how far they run and how many enemies they kill.
 ```
-// When the user runs 500m
-Yerdy.getInstance().playerProgression("distance", "500m");
+// When the user runs 500m - starts the 'distance' player progression category
+Yerdy.getInstance().startPlayerProgression("distance", "500m");
 // When the user runs 1000m
-Yerdy.getInstance().playerProgression("distance", "1000m");
+Yerdy.getInstance().logPlayerProgression("distance", "1000m");
+// When the user runs 1500m
+Yerdy.getInstance().logPlayerProgression("distance", "1500m");
 // etc...
 
-// When the users kills 50 enemies
-Yerdy.getInstance().playerProgression("kills", "50");
+// When the users kills 50 enemies - starts the 'kills' player progression category
+Yerdy.getInstance().startPlayerProgression("kills", "50");
 // When the users kills 100 enemies
-Yerdy.getInstance().playerProgression("kills", "100");
+Yerdy.getInstance().logPlayerProgression("kills", "100");
+// When the users kills 150 enemies
+Yerdy.getInstance().logPlayerProgression("kills", "150");
 // etc...
 ```
 
