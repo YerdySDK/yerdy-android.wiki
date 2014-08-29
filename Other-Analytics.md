@@ -19,16 +19,19 @@ Yerdy.getInstance().logPlayerProgression("kills", "150");
 // etc...
 ```
 
-## Screen Visit Tracking
+## Feature Use Tracking
 
-You can track which screens your users visit via the ```logScreenVisit(String name)``` method.  For example, you could gain insight into which screens users frequent the most.
-```
-// When they visit the store
-Yerdy.getInstance().logScreenVisit("store");
+You can track which features your users use via the `logFeatureUse(...)` method.  This can aid you when making decisions about which features to improve, or if you need to bring more attention to a feature in your game.
 
-// When they visit the settings screen
-Yerdy.getInstance().logScreenVisit("settings");
 ```
+// For example, when they visit the store
+Yerdy.getInstance().logFeatureUse("store");
+
+// For example, when they visit the settings screen
+Yerdy.getInstance().logFeatureUse("settings");
+```
+
+You'll need to approve which screens you wish to track in the dashboard.  Navigate to your app on the [Apps](http://dashboard.yerdy.com/dashboard/apps/) page, then *Configure* &#8594; *Feature Tracking*.
 
 ## Ad Network Tracking
 
