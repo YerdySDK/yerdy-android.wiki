@@ -59,6 +59,8 @@ earnedCurrencies.put("Silver", 5);
 Yerdy.getInstance().earnedCurrency(this, earnedCurrencies);
 ```
 
+***Note:***  *All earned currency amounts must be positive values (greater than 0).*
+
 ### User purchased an in-game item
 
 When a user purchases an in-game item (for example, when they buy a powerup with your in-game currency) you should report that to Yerdy via the `purchasedItem(String item, Map<String, Integer> currencies)` method:
@@ -69,6 +71,8 @@ Map<String, Integer> itemPrice = new HashMap<String, Integer>();
 itemPrice.put("Silver", 5);
 Yerdy.getInstance().purchasedItem(itemName, itemPrice);
 ```
+
+***Note:***  *All spent currency amounts must be positive values (greater than 0).*
 
 ### User made an in-app purchase
 
@@ -93,6 +97,8 @@ YRDPurchaseAmazon purchase = new YRDPurchaseAmazon("com.your.item.sku", [Real Cu
 ```
 
 If you have any in-app purchases that don't reward currency (for example, a "Remove Ads" product), you can pass in `null` for the currencies or you can use the `purchasedInApp(YRDPurchase purchase)` method.
+
+***Note:***  *All purchased currency amounts must be positive values (greater than 0).*
 
 ## For Existing Apps
 
