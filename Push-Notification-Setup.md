@@ -21,7 +21,7 @@ Enable "Google Cloud Messaging for Android" under "APIs & auth" if it is not alr
 - "Crendentials" under "APIs & auth"
 - "Create New Key"
 - "Server Key"
-- Add the following IP value ```2a01:4f8:b0:9243::2```
+- Add the following IP value ```78.47.162.198```
 - The generated API key needs to be applied to our system
 ![]( https://raw.github.com/YerdySDK/yerdy-android/master/documentation/images/gcm_serverkey.png)
 - In the Yerdy Dashboard on the Account page you will find the entry for the API Key
