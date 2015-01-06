@@ -114,7 +114,7 @@ public void handleItemPurchase(YRDItemPurchase purchase) {
 
 ### Navigation Events
 
-Messages can also trigger navigation events.  For example, you can setup an action in the Yerdy dashboard that sends users to the store screen inside your game.  To handle this, you'll need to implement the `handleNavigation(String screen)`
+Messages can also trigger navigation events.  For example, you can setup an action in the Yerdy dashboard that sends users to the store screen inside your game.  To handle this, you'll need to implement the `handleNavigation(String screen)` method.  For example:
 
 ```
 @Override
